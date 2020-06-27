@@ -44,7 +44,7 @@ client端会对某个znode建立一个watcher事件，当该znode发生变化时
 1. 缓存
 2. 共享Session
 3. 消息队列系统
-4. 分布式锁
+4. 分布式锁(https://juejin.im/post/5cc165816fb9a03202221dd5)
 
 ### 单线程的Redis为什么快
 
