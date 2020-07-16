@@ -836,6 +836,7 @@ Spring使用了三级缓存解决了循环依赖的问题。在populateBean()给
 参考文章：[自己写个Spring MVC](https://zhuanlan.zhihu.com/p/139751932)
 
 ## 消息队列
+https://www.jianshu.com/p/8a5630e2c317
 
 ### 为什么需要消息队列
 
